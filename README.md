@@ -1,11 +1,9 @@
 # 書籍『高校数学の延長でわかる物理数学入門』サポートサイト
 
-<!-- TODO: 書影・図版サムネイルを images/ に置いて差し替え
-<img src="images/hyoshi.png" width="180" alt="表紙"><img src="images/xxx.png" width="260" alt="図x"><img src="images/yyy.png" width="260" alt="図y">
--->
+<img src="images/hyoshi.png" width="240" alt="表紙"><img src="images/hyoshi2.png" width="240" alt="表紙">
 
-<!-- TODO: 刊行後に差し替え -->
 [Amazonへのリンク](https://www.amazon.co.jp/dp/4065448018//)
+
 
 ---
 
