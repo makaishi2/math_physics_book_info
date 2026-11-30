@@ -5,7 +5,7 @@
 -->
 
 <!-- TODO: 刊行後に差し替え -->
-[Amazonへのリンク](https://www.amazon.co.jp/dp/XXXXXXXXXX/)
+[Amazonへのリンク](https://www.amazon.co.jp/dp/4065448018//)
 
 ---
 
